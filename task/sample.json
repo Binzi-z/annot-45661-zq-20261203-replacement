@@ -1,0 +1,30 @@
+{
+  "versions": [
+    {
+      "id": "v1",
+      "fields": [
+        {
+          "id": "f1",
+          "name": "count",
+          "type": "integer"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "fields": [
+        {
+          "id": "f1",
+          "name": "quantity",
+          "type": "integer"
+        }
+      ]
+    }
+  ],
+  "submitted": {
+    "version": "v1",
+    "values": {
+      "f1": 2
+    }
+  }
+}
